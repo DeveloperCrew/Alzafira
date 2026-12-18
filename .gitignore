@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Next.js and TypeScript output
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Legacy local restaurant data
+.data/
+
+# Environment variables and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs, test output and local deployment settings
+*.log
+coverage/
+.vercel/
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

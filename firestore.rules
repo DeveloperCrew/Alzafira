@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Guests and staff use /api/table. The server's Admin SDK uses IAM.
+    // Deny direct client access to every collection and subcollection.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
